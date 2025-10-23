@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dapatkan Mobil impianmu di MG Buah Batu dengan kualitas pelayanan terbaik. Pilihan mobil berkualitas, harga terbaik, dan pelayanan profesional.">
+  <meta name="keywords" content="MG Buah Batu, mobil MG, jual mobil Bandung, mobil bekas MG, showroom mobil MG">
+  <meta name="author" content="MG Buah Batu">
+  <title>MG Buah Batu - Mobil Impianmu Ada di Sini</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background: linear-gradient(90deg, #111, #c00);
+      text-align: center;
+      padding: 60px 20px;
+      color: #ffd700;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #ffd700;
+    }
+
+    header p {
+      color: #fff;
+      font-size: 1.1em;
+    }
+
+    .cars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      background-color: #000;
+    }
+
+    .car {
+      background-color: #1a1a1a;
+      border: 2px solid #c00;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(255, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .car:hover {
+      transform: translateY(-5px);
+    }
+
+    .car img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 15px;
+    }
+
+    .car-info h3 {
+      color: #ffd700;
+      margin-bottom: 5px;
+    }
+
+    .car-info p {
+      margin: 4px 0;
+      font-size: 0.95em;
+    }
+
+    .whatsapp-btn {
+      display: block;
+      text-align: center;
+      background-color: #25d366;
+      color: #fff;
+      padding: 10px;
+      text-decoration: none;
+      border-radius: 8px;
+      margin: 15px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe57;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MG Buah Batu</h1>
+    <p>"Dapatkan Mobil impianmu di MG Buah Batu dengan kualitas pelayanan terbaik"</p>
+  </header>
+
+  <section class="cars">
+    <!-- Dummy 14 mobil -->
+    <!-- Kamu bisa ganti gambar dan info di sini -->
+    <script>
+      const cars = [
+        {nama: "MG ZS 2023", harga: "Rp 345.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?car"},
+        {nama: "MG HS 2022", harga: "Rp 465.000.000", tahun: "2022", img: "https://source.unsplash.com/600x400/?suv"},
+        {nama: "MG 5 GT", harga: "Rp 399.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?sportscar"},
+        {nama: "MG ZS EV", harga: "Rp 550.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?electric-car"},
+        {nama: "MG Hector", harga: "Rp 420.000.000", tahun: "2022", img: "https://source.unsplash.com/600x400/?suv-car"},
+        {nama: "MG Gloster", harga: "Rp 780.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?luxury-car"},
+        {nama: "MG Astor", harga: "Rp 370.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?car-interior"},
+        {nama: "MG RX5", harga: "Rp 490.000.000", tahun: "2022", img: "https://source.unsplash.com/600x400/?car-exterior"},
+        {nama: "MG Marvel R", harga: "Rp 600.000.000", tahun: "2024", img: "https://source.unsplash.com/600x400/?electric-suv"},
+        {nama: "MG 3 Hatchback", harga: "Rp 285.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?hatchback"},
+        {nama: "MG Pilot", harga: "Rp 510.000.000", tahun: "2022", img: "https://source.unsplash.com/600x400/?black-car"},
+        {nama: "MG One", harga: "Rp 475.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?red-car"},
+        {nama: "MG 6 Sedan", harga: "Rp 460.000.000", tahun: "2023", img: "https://source.unsplash.com/600x400/?sedan"},
+        {nama: "MG Classic", harga: "Rp 250.000.000", tahun: "2020", img: "https://source.unsplash.com/600x400/?classic-car"},
+      ];
+
+      const carsContainer = document.currentScript.parentElement;
+      cars.forEach(car => {
+        carsContainer.innerHTML += `
+          <div class="car">
+            <img src="${car.img}" alt="${car.nama}">
+            <div class="car-info">
+              <h3>${car.nama}</h3>
+              <p><b>Harga:</b> ${car.harga}</p>
+              <p><b>Tahun:</b> ${car.tahun}</p>
+            </div>
+            <a class="whatsapp-btn" href="https://wa.me/6282129294700?text=Halo%20saya%20tertarik%20dengan%20${encodeURIComponent(car.nama)}" target="_blank">Hubungi via WhatsApp</a>
+          </div>
+        `;
+      });
+    </script>
+  </section>
+
+  <footer>
+    © 2025 MG Buah Batu. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
